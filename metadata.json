@@ -1,0 +1,7 @@
+{
+  "name": "PhotoRevive AI",
+  "description": "AI-powered photo restoration and creative enhancement suite for old, blurry, damaged, and portrait photos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
